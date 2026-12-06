@@ -3,11 +3,16 @@ node_modules/
 
 # Environment variables (secrets)
 .env
+.env.*
+!.env.example
 
 # Logs
+logs/
+*.log
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+pnpm-debug.log*
 
 # OS files
 .DS_Store
@@ -15,7 +20,13 @@ Thumbs.db
 
 # Build folders
 dist/
+dist-ssr/
 build/
+
+# Test coverage
+coverage/
 
 # Editor settings
 .vscode/
+.idea/
+*.swp
