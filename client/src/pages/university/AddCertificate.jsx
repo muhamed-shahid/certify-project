@@ -21,7 +21,7 @@ const AddCertificate = () => {
     })
   }
 
-  const handleSubmit = async(e)=>{
+  const handleSubmit = async()=>{
 
     try{
       const token = localStorage.getItem("token")
