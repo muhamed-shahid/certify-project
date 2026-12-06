@@ -21,7 +21,7 @@ const ViewCertificate = () => {
           }
         );
         setCertificates(res.data);
-      } catch (err) {
+      } catch {
         setError("Server error! Please try again later.");
       }
     };
